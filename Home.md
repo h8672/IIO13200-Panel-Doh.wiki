@@ -9,6 +9,14 @@
 
 ##2. Tietoa ohjelmasta (mitä tekee, miksi etc)
 
+* Ohjelma antaa käyttäjälleen tavan yhdistää omaan MySQL serveriinsä käyttäen nettisivua turvallisesti.
+* Kysyy käyttäjältä:
+  * mysql serverin osoitteen, jotta osaa yhdistää oikeaan osoitteeseen
+  * mysql serveriä valittaessa sen käyttäjä tunnuksen ja salasanan, jotta näitä tietoja ei tallennettaisi minnekkään
+  * mysql serverin databasen, tablen ja log:n, joita käyttäjä pystyy seuraamaan.
+* Ohjelmalla käyttäjä voi muokata valitun databasen tablen muuttujia tai lisätä listaan uusia tavaroita.
+
+
 ###Toteutetut toiminnalliset vaatimukset
 
 * Kirjautuminen sisään
@@ -17,15 +25,21 @@
 
 ###Toteuttamatta jääneet toiminnalliset vaatimukset
 
-* 
+* MySQL serveriin yhdistämisen toiminnallisuus näkymään
 
 ###Toiminnallisuus joka toteutettiin ohi/yli alkuperäisten vaatimusten
 
-* 
+* Xml-dokumentin käyttö on yhden tiedoston varassa. Jos sivustoon yhdistää useampi käyttäjä samaan aikaan niin lukija voi mennä tukkoon.
+  * Dokumenttiin voi lisätä uusia käyttäjiä rekisteröimällä.
+  * Dokumentista luetaan vanhat käyttäjät
+  * Dokumentti sisältää lisätyt mysql serverit
+  * Tarkoituksena oli laittaa nämä omien käyttäjän kansioiden alle.
 
 ###Ei-toiminnalliset vaatimukset, sekä mahdolliset rajoitukset
 
-* 
+* Käyttäjä tiedot ovat omissa kansioissaan
+* Käyttäjät löytyvät yhden xml tiedoston alta
+* -.----------------------
 
 * listaa toteutetut toiminnalliset vaatimukset
 * listaa toteuttamatta jääneet toiminnalliset vaatimukset
@@ -41,10 +55,26 @@
 * kuvaukset tietokannoista ml. tietokanta-kaavio
 * laita tarvittaessa mukaan tietokannan luontiskriptit ja testidatan lisäysskriptit
 * Huomioitavaa käytössä
+  * Ohjelma on keskeneräinen.
 
 ##5. Tiedossa olevat ongelmat ja bugit sekä jatkokehitysideat
 
-* 
+* Käyttäjä voi mennä seuraaviin sivustoihin ilman kirjautumista, koska ne ovat **kommentoitu** testaamista varten. mutta niitä ei voi käyttää ilman kirjautumista, koska ei voida hakea tietoja ilman kirjautumista.
+  * Settings.aspx
+  * SQLview.aspx
+
+Jatkokehitykseen:
+* Käyttäjä tiedot omiin kansioihin, jolla vältetään yksittäisen xml-tiedoston sotkuinen käyttötapa, joka saattaa lopulta johtaa korruptioon usean samanaikasen käyttäjän takia.
+* Uudet käyttäjät väliaikaisesti omaan xml-tiedostoon ja ne liitetään erikseen sopivalla ajankohdalla vanhan xml-tiedoston jatkoksi.
+* MySQL tietokantojen yhdistäminen näkymän toiminnallisuuteen.
+  * MySQL tietokannan sivun lisäys
+  * MySQL tietokannasta haetaan:
+    * Databaset
+    * Tablet(*)
+    * Tablen Attribuutit(*)
+    * Tablen Itemit(*)
+    * MySQL logi
+    * (*) Muokattava, lisättävä ja poistettava.
 
 ##6. Mitä opittu, mitkä olivat suurimmat haasteet, mitä kannattaisi tutkia/opiskella lisää jne
 
