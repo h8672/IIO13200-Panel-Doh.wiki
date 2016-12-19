@@ -61,6 +61,14 @@ Konfiguroitavat asiat
 
 ##3. Kuvaruutukaappaukset tärkeimmistä käyttöliittymistä + lyhyet käyttöohjeet jollei "ilmiselvää"
 
+![](https://github.com/h8672/IIO13200-Panel-Doh/blob/master/Pictures/1.JPG)
+![](https://github.com/h8672/IIO13200-Panel-Doh/blob/master/Pictures/2.JPG)
+![](https://github.com/h8672/IIO13200-Panel-Doh/blob/master/Pictures/3.JPG)
+![](https://github.com/h8672/IIO13200-Panel-Doh/blob/master/Pictures/4.JPG)
+![](https://github.com/h8672/IIO13200-Panel-Doh/blob/master/Pictures/5.JPG)
+![](https://github.com/h8672/IIO13200-Panel-Doh/blob/master/Pictures/6.JPG)
+![](https://github.com/h8672/IIO13200-Panel-Doh/blob/master/Pictures/7.JPG)
+
 ##4. Ohjelman tarvitsemat /mukana tulevat tiedostot/tietokannat
 
 * Ei tarvitse erillistä tiedostoa.
