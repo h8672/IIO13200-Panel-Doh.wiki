@@ -2,12 +2,12 @@
 
 ##1. Asennus
 
-* Mitä asioita tehtävä ja huomioitava asennuksessa
-  * D-aseman käyttö, Siellä pitää olla H8672 kansio, jonne ilmestyy sivua käynnistäessä users.xml tiedosto. Ei osaa luoda kyseistä kansiota itse vielä.
-* Käytetyt=tarvittavat .NET Frameworkin ulkopuoliset kirjastot
-  * Mysql kirjasto asennettuna NuGetissa.
-* Konfiguroitavat asiat
-  * Ei pitäisi olla mitään säädettävää, kun ohjelma käynnistetään.
+Mitä asioita tehtävä ja huomioitava asennuksessa
+* D-aseman käyttö, Siellä pitää olla H8672 kansio, jonne ilmestyy sivua käynnistäessä users.xml tiedosto. Ei osaa luoda kyseistä kansiota itse vielä.
+Käytetyt=tarvittavat .NET Frameworkin ulkopuoliset kirjastot
+* Mysql kirjasto asennettuna NuGetissa.
+Konfiguroitavat asiat
+* Ei pitäisi olla mitään säädettävää, kun ohjelma käynnistetään.
 
 ##2. Tietoa ohjelmasta (mitä tekee, miksi etc)
 
@@ -19,14 +19,16 @@
 * Ohjelmalla käyttäjä voi muokata valitun databasen tablen muuttujia tai lisätä listaan uusia tavaroita.
 
 
-###Toteutetut toiminnalliset vaatimukset
+###2.1. Toteutetut toiminnalliset vaatimukset
 
 * Kirjautuminen sisään
 * Rekisteröityminen
 * UI
+  * MySQL serverin kysely käyttäjänimeä ja salasanaa varten puuttuu vielä
 
-###Toteuttamatta jääneet toiminnalliset vaatimukset
+###2.2. Toteuttamatta jääneet toiminnalliset vaatimukset
 
+* Käyttäjien salasanojen hashaus
 * MySQL serverin yhdistäminen toiminnallisuus näkymään
 * MySQL näkymän toiminnot 
   * MySQL Database ja table valinta
@@ -40,9 +42,8 @@
     * Valittaessa kysyy serverin käyttäjän tunnusta ja salasanaa.
   * Sähköpostin vaihto
   * Salasanan vaihto
-  * 
 
-###Toiminnallisuus joka toteutettiin ohi/yli alkuperäisten vaatimusten
+###2.3. Toiminnallisuus joka toteutettiin ohi/yli alkuperäisten vaatimusten
 
 * Xml-dokumentin käyttö on yhden tiedoston varassa. Jos sivustoon yhdistää useampi käyttäjä samaan aikaan niin lukija voi mennä tukkoon.
   * Dokumenttiin voi lisätä uusia käyttäjiä rekisteröimällä.
@@ -50,7 +51,7 @@
   * Dokumentti sisältää lisätyt mysql serverit
   * Tarkoituksena oli laittaa nämä omien käyttäjän kansioiden alle.
 
-###Ei-toiminnalliset vaatimukset, sekä mahdolliset rajoitukset
+###2.4. Ei-toiminnalliset vaatimukset, sekä mahdolliset rajoitukset
 
 * Käyttäjä tiedot ovat omissa kansioissaan
 * Käyttäjät löytyvät yhden xml tiedoston alta
@@ -90,7 +91,7 @@ Jatkokehitykseen:
 
 ##6. Mitä opittu, mitkä olivat suurimmat haasteet, mitä kannattaisi tutkia/opiskella lisää jne
 
-Suurin haaste oli aikatauluttaa harjoitustyö muiden kurssien kanssa. Liian paljon painetta, kun oli monta projektia joissa kaikki oli suunnilleen eri henkilöiden kanssa ja 3 yksin. Pääosin tein tätä työtä 4h viikossa, ja 3 viikonloppuna 10h, 2 keskiviikkona 3h. 7 viikkoa. 20 tuntia muiden tuntien lomassa tutkimista.
+Suurin haaste oli aikatauluttaa harjoitustyö muiden kurssien kanssa. Liian paljon painetta, kun oli monta projektia joissa kaikki oli suunnilleen eri henkilöiden kanssa ja 3 yksin.
 
 Alussa tuli ui nopeaan näkyviin ohjelmaan, rentouduin ja seurasin tiiviisti tuntia luokassa. Sitten kun olin saanu sen osittaisen ui:n toimimaan niin huomasin, että eihän tää nyt näin helppoa ollukkaan, puolet UI:sta toimii, mutta loppu osa tarvii tuntemattomia palikoita, en tiedä miten ne toimii vielä ja aika alkaa loppua. Joten joiduin googlaamaan asp.netin objekteja vähän aikaan ja valihtemaan sopivan ja jonka sain toimimaan.
 
