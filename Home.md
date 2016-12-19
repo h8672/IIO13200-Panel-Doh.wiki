@@ -39,7 +39,7 @@
 
 * Käyttäjä tiedot ovat omissa kansioissaan
 * Käyttäjät löytyvät yhden xml tiedoston alta
-* -.----------------------
+* -----------------------
 
 * listaa toteutetut toiminnalliset vaatimukset
 * listaa toteuttamatta jääneet toiminnalliset vaatimukset
@@ -78,7 +78,13 @@ Jatkokehitykseen:
 
 ##6. Mitä opittu, mitkä olivat suurimmat haasteet, mitä kannattaisi tutkia/opiskella lisää jne
 
+Suurin haaste oli aikatauluttaa harjoitustyö muiden kurssien kanssa. Liian paljon painetta, kun oli monta projektia joissa kaikki oli suunnilleen eri henkilöiden kanssa ja 3 yksin. Pääosin tein tätä työtä 4h viikossa, ja 3 viikonloppuna 10h, 2 keskiviikkona 3h. 7 viikkoa. 20 tuntia muiden tuntien lomassa tutkimista.
 
+Alussa ui tuli nopeaan näkyviin, rentouduin ja seurasin tiiviisti tuntia luokassa. Sitten kun olin saanu sen toimimaan niin huomasin, että eihän tää nyt näin helppoa ollukkaan, puolet UI:sta toimii, mutta loppu osa tarvii tuntemattomia palikoita ja en tiedä miten ne toimii vielä. Joten joiduin googlaamaan asp.netin objekteja vähän aikaan ja valihtemaan sopivan ja jonka sain toimimaan.
+
+Eli lopulta projekti oli liian suuri yksin tehtäväksi.
 
 ##7. Tekijät, vastuiden ja työmäärän jakautuminen sekä tekijöiden perusteltu ehdotus arvosanaksi
+
+* Kokkonen Juha-Matti, kaikki 84h, ehdotan arvosanaa 1
 
