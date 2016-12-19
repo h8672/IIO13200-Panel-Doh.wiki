@@ -23,6 +23,7 @@
 
 * Kirjautuminen sisään
 * Rekisteröityminen
+* UI
 
 ###Toteuttamatta jääneet toiminnalliset vaatimukset
 
@@ -61,15 +62,14 @@
 
 ##4. Ohjelman tarvitsemat /mukana tulevat tiedostot/tietokannat
 
+* Ei tarvitse erillistä tiedostoa.
 * Ei tarvitse omaa tietokantaa pyöriäkseen.
-
-* kuvaukset tietokannoista ml. tietokanta-kaavio
-* laita tarvittaessa mukaan tietokannan luontiskriptit ja testidatan lisäysskriptit
 * Huomioitavaa käytössä
   * Ohjelma on keskeneräinen.
 
 ##5. Tiedossa olevat ongelmat ja bugit sekä jatkokehitysideat
 
+Ongelmia:
 * Käyttäjä voi mennä seuraaviin sivustoihin ilman kirjautumista, koska ne ovat **kommentoitu** testaamista varten. mutta niitä ei voi käyttää ilman kirjautumista, koska ei voida hakea tietoja ilman kirjautumista.
   * Settings.aspx
   * SQLview.aspx
@@ -98,4 +98,4 @@ Eli lopulta projekti oli liian suuri yksin tehtäväksi.
 
 ##7. Tekijät, vastuiden ja työmäärän jakautuminen sekä tekijöiden perusteltu ehdotus arvosanaksi
 
-* Kokkonen Juha-Matti, kaikki 84h, ehdotan arvosanaa 1
+* Kokkonen Juha-Matti, kaikki 84h, ehdotan arvosanaa 1, sillä tavoite ei ole korkeampi.
